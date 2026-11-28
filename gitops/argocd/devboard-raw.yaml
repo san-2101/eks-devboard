@@ -10,7 +10,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/LondheShubham153/devboard.git
+    repoURL: https://github.com/san-2101/eks-devboard.git 
     targetRevision: gitops
     path: k8s
 
