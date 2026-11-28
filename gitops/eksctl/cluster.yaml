@@ -9,7 +9,7 @@ kind: ClusterConfig
 
 metadata:
   name: devboard
-  region: us-west-2
+  region: ap-south-1
   # Version omitted on purpose: eksctl picks a currently-supported default.
   # Pin one if you need to, e.g.  version: "1.31"
 
