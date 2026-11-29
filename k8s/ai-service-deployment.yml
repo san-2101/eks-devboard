@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: devboard-ai-service
-          image: trainwithshubham/devboard-ai-service:sha-5c494bd
+          image: sandeeppatitripathi/devboard-ai-service:sha-da071ef
           ports:
             - containerPort: 3005
           env:
